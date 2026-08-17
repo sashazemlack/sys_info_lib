@@ -1,0 +1,87 @@
+# Build trees
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+/__cmake_systeminformation/
+CMakeUserPresets.json
+
+# In-tree CMake / Ninja (if configured in the source dir)
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+cmake_uninstall.cmake
+compile_commands.json
+CTestTestfile.cmake
+install_manifest.txt
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+Testing/
+
+# Objects and libraries
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dll.a
+*.dylib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.su
+*.dSYM/
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Compilers / linkers
+*.gch
+*.pch
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+*.d
+
+# IDEs and editors
+.vs/
+.vscode/
+.idea/
+.cache/
+*.user
+*.suo
+*.ncb
+*.aps
+*.opendb
+*.VC.db
+*.VC.opendb
+*.code-workspace
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Clangd / ccls / bear
+.clangd/
+.ccls-cache/
+.cache/clangd/
+
+# Python (local ctypes tests)
+__pycache__/
+*.pyc
+
+# Wine
+*.exe.so

@@ -1,0 +1,4 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/sys_infoTargets.cmake")
+check_required_components(sys_info)

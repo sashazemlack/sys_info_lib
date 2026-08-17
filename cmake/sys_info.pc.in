@@ -1,0 +1,10 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/@CMAKE_INSTALL_INCLUDEDIR@
+
+Name: sys_info
+Description: Cross-platform system information library
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -lsys_info
+Cflags: -I${includedir}
